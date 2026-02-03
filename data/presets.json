@@ -1,0 +1,64 @@
+{
+    "Modern Funk": {
+        "genre": "funk",
+        "type": "instrumental",
+        "performance_feel": "energetic",
+        "rhythm": "funk_ghost_notes",
+        "instrumentation": "bass_led",
+        "sound_space": "clean_and_modern",
+        "harmonic_pace": "medium_per_bar"
+    },
+    "Ethereal Lo-Fi": {
+        "genre": "pop",
+        "type": "loop",
+        "performance_feel": "dreamy",
+        "sound_space": "lo_fi_and_warm",
+        "instrumentation": "piano_led",
+        "groove": "light_swing",
+        "harmonic_pace": "slow_changes"
+    },
+    "Aggressive Trap": {
+        "genre": "techno",
+        "type": "instrumental",
+        "performance_feel": "aggressive",
+        "rhythm": "trap_hats",
+        "instrumentation": "drum_led",
+        "sound_space": "punchy_and_compresse"
+    },
+    "Cinematic Epic": {
+        "genre": "cinematic",
+        "type": "instrumental",
+        "performance_feel": "uplifting",
+        "sound_space": "huge_cinematic",
+        "instrumentation": "ensemble_balance",
+        "rhythm": "rock_backbeat",
+        "harmonic_pace": "slow_changes"
+    },
+    "Dark Techno": {
+        "genre": "techno",
+        "type": "instrumental",
+        "performance_feel": "dark",
+        "rhythm": "four_on_the_floor",
+        "groove": "straight",
+        "instrumentation": "lead_synth_led",
+        "chord_type": "dark_minor_tension"
+    },
+    "Acoustic Ballad": {
+        "genre": "pop",
+        "type": "song",
+        "performance_feel": "romantic",
+        "instrumentation": "guitar_led",
+        "sound_space": "close_intimate",
+        "vocal_style": "whispering",
+        "gender": "female"
+    },
+    "Jazz Lounge": {
+        "genre": "jazz",
+        "type": "instrumental",
+        "performance_feel": "chill",
+        "chord_type": "jazzy_extended_11_13",
+        "groove": "heavy_swing",
+        "instrumentation": "piano_led",
+        "harmonic_pace": "fast_multiple_per_ba"
+    }
+}

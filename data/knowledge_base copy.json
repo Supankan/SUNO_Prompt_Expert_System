@@ -1,0 +1,368 @@
+{
+  "categories": [
+    {
+      "id": "performance_feel",
+      "name": "Performance & Feel",
+      "priority": 1,
+      "options": [
+        {
+          "id": "energetic",
+          "label": "Energetic",
+          "suno_token": "energetic",
+          "param_type": null
+        },
+        {
+          "id": "aggressive",
+          "label": "Aggressive",
+          "suno_token": "aggressive",
+          "param_type": null
+        },
+        {
+          "id": "dreamy",
+          "label": "Dreamy",
+          "suno_token": "dreamy",
+          "param_type": null
+        },
+        {
+          "id": "euphoric",
+          "label": "Euphoric",
+          "suno_token": "euphoric",
+          "param_type": null
+        },
+        {
+          "id": "melancholic",
+          "label": "Melancholic",
+          "suno_token": "melancholic",
+          "param_type": null
+        },
+        {
+          "id": "dark",
+          "label": "Dark",
+          "suno_token": "dark",
+          "param_type": null
+        },
+        {
+          "id": "hopeful",
+          "label": "Hopeful",
+          "suno_token": "hopeful",
+          "param_type": null
+        },
+        {
+          "id": "romantic",
+          "label": "Romantic",
+          "suno_token": "romantic",
+          "param_type": null
+        },
+        {
+          "id": "chill",
+          "label": "Chill",
+          "suno_token": "chill",
+          "param_type": null
+        },
+        {
+          "id": "uplifting",
+          "label": "Uplifting",
+          "suno_token": "uplifting",
+          "param_type": null
+        }
+      ]
+    },
+    {
+      "id": "sound_space",
+      "name": "Sound & Space",
+      "priority": 2,
+      "options": [
+        {
+          "id": "clean_and_modern",
+          "label": "Clean and modern",
+          "suno_token": "clean and modern",
+          "param_type": null
+        },
+        {
+          "id": "lo_fi_and_warm",
+          "label": "Lo-fi and warm",
+          "suno_token": "lo-fi and warm",
+          "param_type": null
+        },
+        {
+          "id": "wide_cinematic",
+          "label": "Wide cinematic",
+          "suno_token": "wide cinematic",
+          "param_type": null
+        },
+        {
+          "id": "punchy_and_compresse",
+          "label": "Punchy and compressed",
+          "suno_token": "punchy and compressed",
+          "param_type": null
+        },
+        {
+          "id": "analog_saturated",
+          "label": "Analog saturated",
+          "suno_token": "analog saturated",
+          "param_type": null
+        },
+        {
+          "id": "floating_ambient",
+          "label": "Floating ambient",
+          "suno_token": "floating ambient",
+          "param_type": null
+        },
+        {
+          "id": "close_intimate",
+          "label": "Close & intimate",
+          "suno_token": "close & intimate",
+          "param_type": null
+        },
+        {
+          "id": "dry_punchy",
+          "label": "Dry & punchy",
+          "suno_token": "dry & punchy",
+          "param_type": null
+        },
+        {
+          "id": "small_room",
+          "label": "Small room",
+          "suno_token": "small room",
+          "param_type": null
+        },
+        {
+          "id": "big_hall",
+          "label": "Big hall",
+          "suno_token": "big hall",
+          "param_type": null
+        },
+        {
+          "id": "huge_cinematic",
+          "label": "Huge cinematic",
+          "suno_token": "huge cinematic",
+          "param_type": null
+        },
+        {
+          "id": "dreamy_haze",
+          "label": "Dreamy haze",
+          "suno_token": "dreamy haze",
+          "param_type": null
+        }
+      ]
+    },
+    {
+      "id": "instrumentation",
+      "name": "Instrumentation",
+      "priority": 3,
+      "options": [
+        {
+          "id": "bass_led",
+          "label": "Bass-led",
+          "suno_token": "bass-led",
+          "param_type": null
+        },
+        {
+          "id": "drum_led",
+          "label": "Drum-led",
+          "suno_token": "drum-led",
+          "param_type": null
+        },
+        {
+          "id": "vocal_led",
+          "label": "Vocal-led",
+          "suno_token": "vocal-led",
+          "param_type": null
+        },
+        {
+          "id": "lead_synth_led",
+          "label": "Lead synth-led",
+          "suno_token": "lead synth-led",
+          "param_type": null
+        },
+        {
+          "id": "guitar_led",
+          "label": "Guitar-led",
+          "suno_token": "guitar-led",
+          "param_type": null
+        },
+        {
+          "id": "piano_led",
+          "label": "Piano-led",
+          "suno_token": "piano-led",
+          "param_type": null
+        },
+        {
+          "id": "ensemble_balance",
+          "label": "Ensemble balance",
+          "suno_token": "ensemble balance",
+          "param_type": null
+        },
+        {
+          "id": "counter_melody_heavy",
+          "label": "Counter-melody heavy",
+          "suno_token": "counter-melody heavy",
+          "param_type": null
+        }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "name": "Rhythm",
+      "priority": 4,
+      "options": [
+        {
+          "id": "four_on_the_floor",
+          "label": "Four-on-the-floor",
+          "suno_token": "four-on-the-floor",
+          "param_type": null
+        },
+        {
+          "id": "breakbeat",
+          "label": "Breakbeat",
+          "suno_token": "breakbeat",
+          "param_type": null
+        },
+        {
+          "id": "two_step",
+          "label": "Two-step",
+          "suno_token": "two-step",
+          "param_type": null
+        },
+        {
+          "id": "trap_hats",
+          "label": "Trap hats",
+          "suno_token": "trap hats",
+          "param_type": null
+        },
+        {
+          "id": "funk_ghost_notes",
+          "label": "Funk ghost notes",
+          "suno_token": "funk ghost notes",
+          "param_type": null
+        },
+        {
+          "id": "rock_backbeat",
+          "label": "Rock backbeat",
+          "suno_token": "rock backbeat",
+          "param_type": null
+        }
+      ]
+    },
+    {
+      "id": "groove",
+      "name": "Groove",
+      "priority": 5,
+      "options": [
+        {
+          "id": "straight",
+          "label": "Straight",
+          "suno_token": "straight",
+          "param_type": null
+        },
+        {
+          "id": "light_swing",
+          "label": "Light swing",
+          "suno_token": "light swing",
+          "param_type": null
+        },
+        {
+          "id": "heavy_swing",
+          "label": "Heavy swing",
+          "suno_token": "heavy swing",
+          "param_type": null
+        },
+        {
+          "id": "shuffle",
+          "label": "Shuffle",
+          "suno_token": "shuffle",
+          "param_type": null
+        },
+        {
+          "id": "triplet_grid",
+          "label": "Triplet grid",
+          "suno_token": "triplet grid",
+          "param_type": null
+        },
+        {
+          "id": "half_time_feel",
+          "label": "Half-time feel",
+          "suno_token": "half-time feel",
+          "param_type": null
+        }
+      ]
+    },
+    {
+      "id": "harmonic_pace",
+      "name": "Harmonic Pace",
+      "priority": 6,
+      "options": [
+        {
+          "id": "static_vamp_1_2_chor",
+          "label": "Static vamp (1-2 chords)",
+          "suno_token": "static vamp (1-2 chords)",
+          "param_type": "harmonic_pace"
+        },
+        {
+          "id": "slow_changes",
+          "label": "Slow changes",
+          "suno_token": "slow",
+          "param_type": "harmonic_pace",
+          "incompatible_with": [
+            "energetic"
+          ]
+        },
+        {
+          "id": "medium_per_bar",
+          "label": "Medium (per bar)",
+          "suno_token": "medium (per bar)",
+          "param_type": "harmonic_pace"
+        },
+        {
+          "id": "fast_multiple_per_ba",
+          "label": "Fast (multiple per bar)",
+          "suno_token": "fast",
+          "param_type": "harmonic_pace"
+        }
+      ]
+    },
+    {
+      "id": "chord_type",
+      "name": "Chord Type",
+      "priority": 7,
+      "options": [
+        {
+          "id": "simple_triads",
+          "label": "Simple triads",
+          "suno_token": "triad",
+          "param_type": "chord_type"
+        },
+        {
+          "id": "warm_7ths_9ths",
+          "label": "Warm 7ths/9ths",
+          "suno_token": "warm 7ths/9ths",
+          "param_type": "chord_type"
+        },
+        {
+          "id": "jazzy_extended_11_13",
+          "label": "Jazzy extended (11/13)",
+          "suno_token": "jazzy extended (11/13)",
+          "param_type": "chord_type"
+        },
+        {
+          "id": "modal_dorian_mixolyd",
+          "label": "Modal (Dorian/Mixolydian)",
+          "suno_token": "modal (dorian/mixolydian)",
+          "param_type": "chord_type"
+        },
+        {
+          "id": "dark_minor_tension",
+          "label": "Dark minor tension",
+          "suno_token": "dark minor tension",
+          "param_type": "chord_type"
+        },
+        {
+          "id": "suspended_unresolved",
+          "label": "Suspended unresolved",
+          "suno_token": "suspended unresolved",
+          "param_type": "chord_type"
+        }
+      ]
+    }
+  ]
+}
